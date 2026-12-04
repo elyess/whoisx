@@ -1,0 +1,68 @@
+{
+  "name": "whoisx",
+  "version": "1.0.0",
+  "description": "Umbrella TypeScript WHOIS and RDAP package combining @elyess/whoisx-client and @elyess/whoisx-parser.",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./client": {
+      "types": "./dist/client.d.ts",
+      "import": "./dist/client.js"
+    },
+    "./parser": {
+      "types": "./dist/parser.d.ts",
+      "import": "./dist/parser.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "clean": "rimraf dist coverage *.tsbuildinfo",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "prepublishOnly": "npm run typecheck && npm run build && npm test"
+  },
+  "license": "MIT",
+  "author": "Elyess Zouaghi",
+  "homepage": "https://github.com/elyess/whoisx#readme",
+  "bugs": {
+    "url": "https://github.com/elyess/whoisx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/elyess/whoisx.git"
+  },
+  "keywords": [
+    "whois",
+    "rdap",
+    "parser",
+    "domain",
+    "ip",
+    "asn",
+    "dns",
+    "typescript",
+    "node"
+  ],
+  "dependencies": {
+    "@elyess/whoisx-client": "^0.1.0",
+    "@elyess/whoisx-parser": "^0.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.0",
+    "rimraf": "^5.0.9",
+    "typescript": "^5.9.2",
+    "vitest": "^2.1.1"
+  }
+}
