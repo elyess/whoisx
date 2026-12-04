@@ -1,1 +1,1 @@
-export * from '@elyess/whoisx-parser';
+export * from '@elyessz/whoisx-parser';

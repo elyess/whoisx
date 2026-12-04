@@ -1,6 +1,6 @@
 # whoisx
 
-Umbrella TypeScript WHOIS and RDAP package combining [`@elyess/whoisx-client`](https://github.com/elyess/whoisx-client) and [`@elyess/whoisx-parser`](https://github.com/elyess/whoisx-parser).
+Umbrella TypeScript WHOIS and RDAP package combining [`@elyessz/whoisx-client`](https://github.com/elyess/whoisx-client) and [`@elyessz/whoisx-parser`](https://github.com/elyess/whoisx-parser).
 
 ## Install
 
@@ -13,8 +13,8 @@ npm i whoisx
 Or install either package standalone:
 
 ```bash
-npm i @elyess/whoisx-client
-npm i @elyess/whoisx-parser
+npm i @elyessz/whoisx-client
+npm i @elyessz/whoisx-parser
 ```
 
 ## Usage
