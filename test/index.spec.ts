@@ -1,13 +1,13 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import type { LookupResult } from '@elyessz/whoisx-client';
+import type { LookupResult } from 'whoisx-client';
 
 const lookupMock = vi.fn();
 const lookupDomainMock = vi.fn();
 const lookupIpMock = vi.fn();
 const lookupAsnMock = vi.fn();
 
-vi.mock('@elyessz/whoisx-client', async (importOriginal) => {
-  const actual = await importOriginal<typeof import('@elyessz/whoisx-client')>();
+vi.mock('whoisx-client', async (importOriginal) => {
+  const actual = await importOriginal<typeof import('whoisx-client')>();
   return {
     ...actual,
     lookup: (...args: unknown[]) => lookupMock(...args),

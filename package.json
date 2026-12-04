@@ -1,7 +1,7 @@
 {
   "name": "whoisx",
   "version": "1.0.0",
-  "description": "Umbrella TypeScript WHOIS and RDAP package combining @elyessz/whoisx-client and @elyessz/whoisx-parser.",
+  "description": "Umbrella TypeScript WHOIS and RDAP package combining whoisx-client and whoisx-parser.",
   "type": "module",
   "sideEffects": false,
   "engines": {
@@ -56,8 +56,8 @@
     "node"
   ],
   "dependencies": {
-    "@elyessz/whoisx-client": "^0.1.0",
-    "@elyessz/whoisx-parser": "^0.1.0"
+    "whoisx-client": "^0.1.0",
+    "whoisx-parser": "^0.1.0"
   },
   "devDependencies": {
     "@types/node": "^24.5.0",

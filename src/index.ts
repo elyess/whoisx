@@ -5,7 +5,7 @@ import {
   lookupIp,
   type LookupOptions,
   type LookupResult,
-} from '@elyessz/whoisx-client';
+} from 'whoisx-client';
 import {
   parse,
   parseAsn,
@@ -16,10 +16,10 @@ import {
   type ParsedIpRecord,
   type ParsedRecord,
   type ParseOptions,
-} from '@elyessz/whoisx-parser';
+} from 'whoisx-parser';
 
-export * from '@elyessz/whoisx-client';
-export * from '@elyessz/whoisx-parser';
+export * from 'whoisx-client';
+export * from 'whoisx-parser';
 
 export interface WhoisOptions extends LookupOptions {
   readonly parse?: ParseOptions;
@@ -38,7 +38,7 @@ function splitOptions(options: WhoisOptions = {}): {
   return { lookupOptions, parseOptions };
 }
 
-/** Queries a domain, IP, CIDR, or ASN via @elyessz/whoisx-client and parses it with @elyessz/whoisx-parser. */
+/** Queries a domain, IP, CIDR, or ASN via whoisx-client and parses it with whoisx-parser. */
 export async function whois(query: string, options?: WhoisOptions): Promise<WhoisResult> {
   const { lookupOptions, parseOptions } = splitOptions(options);
   const raw = await lookup(query, lookupOptions);

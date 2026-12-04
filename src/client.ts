@@ -1,1 +1,1 @@
-export * from '@elyessz/whoisx-client';
+export * from 'whoisx-client';
