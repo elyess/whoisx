@@ -1,6 +1,6 @@
 {
   "name": "whoisx",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Umbrella TypeScript WHOIS and RDAP package combining whoisx-client and whoisx-parser.",
   "type": "module",
   "sideEffects": false,
