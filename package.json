@@ -32,6 +32,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "build": "npm run clean && tsc -p tsconfig.build.json",
     "test": "vitest run",
+    "test:live": "WHOISX_LIVE_TESTS=1 vitest run test/live.spec.ts",
     "prepublishOnly": "npm run typecheck && npm run build && npm test"
   },
   "license": "MIT",
