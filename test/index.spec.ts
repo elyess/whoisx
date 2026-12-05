@@ -141,4 +141,11 @@ describe('whoisx umbrella package', () => {
     expect(asn.parsed.asn).toBe(13335);
     expect(asn.parsed.name).toBe('CLOUDFLARENET');
   });
+
+  it('propagates client validation errors without invoking parser', async () => {
+    const invalidErr = new clientEntry.WhoisError('invalid_query', 'Expected an IP address or CIDR block');
+    lookupIpMock.mockRejectedValueOnce(invalidErr);
+
+    await expect(rootEntry.whoisIp('AS13335')).rejects.toBe(invalidErr);
+  });
 });

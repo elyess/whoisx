@@ -28,7 +28,7 @@
     "dist"
   ],
   "scripts": {
-    "clean": "rimraf dist coverage *.tsbuildinfo",
+    "clean": "node -e \"import('node:fs').then(fs => ['dist','coverage','tsconfig.tsbuildinfo','tsconfig.build.tsbuildinfo'].forEach(p => fs.rmSync(p, { recursive: true, force: true })))\"",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "build": "npm run clean && tsc -p tsconfig.build.json",
     "test": "vitest run",
@@ -56,12 +56,11 @@
     "node"
   ],
   "dependencies": {
-    "whoisx-client": "^0.1.0",
-    "whoisx-parser": "^0.1.0"
+    "whoisx-client": "^0.2.0",
+    "whoisx-parser": "^0.2.0"
   },
   "devDependencies": {
     "@types/node": "^24.5.0",
-    "rimraf": "^5.0.9",
     "typescript": "^5.9.2",
     "vitest": "^2.1.1"
   }
