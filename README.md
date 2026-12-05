@@ -1,5 +1,9 @@
 # whoisx
 
+[![CI](https://github.com/elyess/whoisx/actions/workflows/ci.yml/badge.svg)](https://github.com/elyess/whoisx/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/whoisx.svg)](https://www.npmjs.com/package/whoisx)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Umbrella TypeScript WHOIS and RDAP package combining [`whoisx-client`](https://github.com/elyess/whoisx-client) and [`whoisx-parser`](https://github.com/elyess/whoisx-parser).
 
 ## Install
